@@ -41,7 +41,7 @@ jobs:
 
       # No --rm: a crashed container must survive so its logs can be printed.
       - name: Start container
-        run: docker run -d --name "$CONTAINER" -p "$HOST_PORT:80" "$IMAGE"
+        run: docker run -d --name "$CONTAINER" -p "$HOST_PORT:81" "$IMAGE"
 
       - name: Wait for HTTP 200 from GET /
         run: |
